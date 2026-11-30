@@ -278,6 +278,28 @@ body.game #frames{margin:0 6px}
 .hi{transform:translateX(-50%)}.hi.pt{animation:petb 1.6s ease-in-out infinite}@keyframes petb{0%,100%{margin-bottom:0}50%{margin-bottom:6px}}
 .hscene{height:330px}.hsur{display:flex;flex-direction:column;align-items:center;width:100%;margin:14px 0 0;border:4px solid #fff;border-radius:24px;padding:10px;font-family:inherit;font-size:22px;font-weight:900;color:#fff;background:linear-gradient(#c084fc,#9333ea);box-shadow:0 5px 0 #6b21a8;text-shadow:0 2px 0 rgba(0,0,0,.2)}
 .hsur small{font-size:14px;font-weight:800;opacity:.95}.hsw.big{display:block;width:120px;height:90px;margin:6px auto;border-radius:20px}
+
+.hit{position:relative}.hgoal{position:absolute;top:2px;right:4px;font-size:18px;opacity:.5;padding:2px}.hgoal.on{opacity:1;filter:drop-shadow(0 0 4px #f59e0b);animation:bob 1.6s infinite}
+.hdl{position:absolute;top:2px;left:4px;background:#ff4f6d;color:#fff;font-style:normal;font-weight:900;font-size:11px;padding:1px 6px;border-radius:9px}.hit small s{opacity:.55}
+.goalb{display:flex;align-items:center;gap:10px;background:#fff7ed;border:3px solid #fdba74;border-radius:20px;padding:8px 12px;margin:0 0 10px;font-weight:800;color:#7a4a00}.goalb.none{font-size:14px;justify-content:center;background:#fffbeb;border-color:#fde68a}
+.goalb .gt{flex:1;display:flex;flex-direction:column;gap:4px;font-size:15px;color:#1e2257}.goalb .gn{font-weight:900;color:#d97706}.gbuy{padding:6px 12px;font-size:16px}
+.deals{background:linear-gradient(#fff1f2,#ffe4e6);border:3px solid #fda4af;border-radius:20px;padding:8px 10px;margin:0 0 10px}.deals b{font-size:16px;color:#9f1239}.deals b small{color:#e11d48}
+.dlr{display:flex;gap:10px;margin-top:6px}.dl{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;background:#fff;border:3px solid #fff;border-radius:16px;padding:6px 4px;font-family:inherit;box-shadow:0 3px 0 rgba(0,0,0,.12)}.dl small{font-size:13px;font-weight:800;color:#1e2257}.dl span{font-size:14px;font-weight:900;color:#e11d48}.dl s{color:#94a3b8;font-weight:700}
+.wheelw{position:relative;width:270px;margin:0 auto}.wptr{position:absolute;left:50%;top:-12px;transform:translateX(-50%);font-size:34px;color:#e11d48;z-index:2;text-shadow:0 2px 0 #fff}
+.tcloud{position:fixed;left:-90px;z-index:60;border:0;background:transparent;font-size:64px;line-height:1;animation:cloudf 12s linear forwards;filter:drop-shadow(0 6px 6px rgba(0,0,0,.2));padding:0}.tcloud i{position:absolute;left:50%;top:50%;transform:translate(-50%,-45%);font-style:normal;font-size:26px;animation:bob 1.2s infinite}
+@keyframes cloudf{to{left:calc(100vw + 20px)}}
+/* batch 2 */
+.rrow{display:flex;gap:6px;overflow-x:auto;padding:2px 2px 8px;scrollbar-width:none}.rrow::-webkit-scrollbar{display:none}
+.rchip{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;border:0;background:#fff;border-radius:16px;padding:4px 10px;font-family:inherit;box-shadow:0 3px 0 rgba(0,0,0,.13);min-width:74px}.rchip span{font-size:22px}.rchip small{font-size:12px;font-weight:900;color:#1e2257}
+.rchip.on{background:linear-gradient(#a7f3d0,#34c98b);box-shadow:0 3px 0 #15803d}.rchip.lock{opacity:.85;background:#eef}
+.hact{display:flex;gap:8px;margin:0 0 10px}.hact button{flex:1;border:3px solid #fff;border-radius:18px;padding:8px 4px;font-family:inherit;font-size:15px;font-weight:900;color:#1e2257;background:#fff;box-shadow:0 4px 0 rgba(0,0,0,.13)}.hact button.on{background:linear-gradient(#ffe27a,#ffc83d);box-shadow:0 4px 0 #c28a00}
+.hint{text-align:center;font-weight:900;color:#9333ea;margin:-4px 0 8px}
+.hi.mv{pointer-events:auto;touch-action:none;cursor:grab;outline:3px dashed rgba(255,255,255,.95);outline-offset:4px;border-radius:12px}.hi.mv.drag{cursor:grabbing;filter:drop-shadow(0 10px 8px rgba(0,0,0,.35));animation:none}
+.hi.pf{pointer-events:auto;cursor:pointer}.hi .hh{position:absolute;left:50%;top:100%;transform:translateX(-50%);font-size:11px;font-style:normal;font-weight:900;background:#fff;color:#e11d48;border-radius:10px;padding:1px 5px;line-height:1.2;white-space:nowrap}
+.hi.wig{animation:wig .5s}@keyframes wig{0%,100%{rotate:0deg}25%{rotate:-14deg}75%{rotate:14deg}}
+.hfly{position:fixed;z-index:9999;font-size:26px;pointer-events:none;animation:hflyk 1.1s ease-out forwards}@keyframes hflyk{from{transform:translateY(0) scale(.6);opacity:1}to{transform:translateY(-90px) scale(1.2);opacity:0}}
+.pframe{background:#fff;border-radius:22px;padding:10px;box-shadow:0 0 0 6px #ffc83d;margin-bottom:12px}.pframe .hscene{margin-bottom:6px;height:300px}.pcap{font-weight:900;font-size:20px;color:#1e2257;margin-bottom:6px}.pframe small{font-weight:800;color:#64748b}
+.vgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
 </style></head><body>
 <div id="top"></div>
 <main id="main"></main>
@@ -550,10 +572,11 @@ EA.players=()=>{try{const a=JSON.parse(EA.store.get('ea1:players')||'[]');return
 EA.setPlayers=a=>EA.store.set('ea1:players',JSON.stringify(a));
 EA.idOf=n=>n.toLowerCase();
 EA.clean=n=>String(n||'').replace(/[\u0000-\u001f\u007f<>]/g,'').replace(/\s+/g,' ').trim().slice(0,14).replace(/(^|\s)([a-z])/g,(m,a,b)=>a+b.toUpperCase());
-EA.def=name=>({v:1,id:EA.idOf(name),name,created:Date.now(),fav:'chick',stars:0,coins:0,boxes:0,chars:{chick:1},acc:{},wear:{},stages:{},rounds:{},isl:{},finale:0,unlockAll:false,opened:0,tut:0,day:{last:'',run:0},dm:{d:'',c:0,done:0},best:0,boss:{},seen:{},house:{wall:'w0',floor:'f0'},hown:{w0:1,f0:1}});
+EA.def=name=>({v:1,id:EA.idOf(name),name,created:Date.now(),fav:'chick',stars:0,coins:0,boxes:0,chars:{chick:1},acc:{},wear:{},stages:{},rounds:{},isl:{},finale:0,unlockAll:false,opened:0,tut:0,day:{last:'',run:0},dm:{d:'',c:0,done:0},best:0,boss:{},seen:{},wheel:{last:''},goal:'',clouds:{d:'',n:0},house:{wall:'w0',floor:'f0'},hown:{w0:1,f0:1}});
 EA.norm=p=>{p=p&&typeof p==='object'?p:{};const name=EA.clean(p.name)||'Player',d=EA.def(name),n=x=>Math.max(0,Math.floor(+x||0)),own=(o,keys)=>{const r={};if(o&&typeof o==='object')keys.forEach(k=>{if(o[k])r[k]=1});return r};
  d.created=n(p.created)||Date.now();d.stars=n(p.stars);d.coins=n(p.coins);d.boxes=n(p.boxes);d.opened=n(p.opened);d.finale=n(p.finale);d.unlockAll=!!p.unlockAll;d.tut=n(p.tut);
  {const ds=x=>/^\d{4}-\d{2}-\d{2}$/.test(x)?x:'';const y=p.day||{},m=p.dm||{};d.day={last:ds(y.last),run:n(y.run)};d.dm={d:ds(m.d),c:n(m.c),done:m.done?1:0};d.best=n(p.best);d.house={wall:'w0',floor:'f0'};d.hown={w0:1,f0:1};if(EA.HC){const ids={};EA.HC.forEach(t=>t.items.forEach(i=>ids[i[0]]=t.k));if(p.hown&&typeof p.hown==='object')Object.keys(p.hown).forEach(k=>{if(ids[k]&&p.hown[k])d.hown[k]=1});const h=p.house&&typeof p.house==='object'?p.house:{};EA.HC.forEach(t=>{const v=h[t.k];if(t.m){const a=(Array.isArray(v)?v:(v?[v]:[])).filter((x,i,r)=>ids[x]===t.k&&d.hown[x]&&r.indexOf(x)===i).slice(-t.m);if(a.length)d.house[t.k]=a}else if(v&&ids[v]===t.k&&d.hown[v])d.house[t.k]=v})}
+ {const wl=p.wheel&&typeof p.wheel==='object'?p.wheel:{},cl=p.clouds&&typeof p.clouds==='object'?p.clouds:{};d.wheel={last:ds(wl.last)};d.clouds={d:ds(cl.d),n:n(cl.n)};d.goal=(typeof p.goal==='string'&&EA.hItem&&EA.hItem(p.goal))?p.goal:''}
  d.seen={};if(p.seen&&typeof p.seen==='object')Object.keys(p.seen).slice(0,600).forEach(k=>{if(p.seen[k])d.seen[k]=1});d.boss={};if(p.boss&&typeof p.boss==='object')Object.keys(p.boss).slice(0,200).forEach(k=>{d.boss[k]=n(p.boss[k])})}
  d.chars=own(p.chars,CH.map(c=>c.k));d.chars.chick=1;d.acc=own(p.acc,ACC.map(a=>a.k));
  d.fav=d.chars[p.fav]?p.fav:'chick';d.wear={};if(p.wear&&typeof p.wear==='object')Object.keys(p.wear).forEach(k=>{if(d.chars[k]&&d.acc[p.wear[k]])d.wear[k]=p.wear[k]});
@@ -572,6 +595,7 @@ EA.ac=null;
 EA.tone=(f,t,d,type,v)=>{if(!PREF.c)return;try{EA.ac=EA.ac||new(window.AudioContext||window.webkitAudioContext)();const a=EA.ac;if(a.state==='suspended')a.resume();const o=a.createOscillator(),g=a.createGain();o.type=type||'triangle';o.frequency.value=f;o.connect(g);g.connect(a.destination);const s=a.currentTime+t;g.gain.setValueAtTime(.001,s);g.gain.exponentialRampToValueAtTime(v||.16,s+.02);g.gain.exponentialRampToValueAtTime(.001,s+d);o.start(s);o.stop(s+d+.02)}catch(e){}};
 EA.sfx=n=>{const T=EA.tone,S={
  tap:()=>T(660,0,.08,'sine',.1),
+ tick:()=>T(1100,0,.03,'square',.03),
  coin:()=>{T(988,0,.08,'square',.06);T(1319,.07,.14,'square',.06)},
  star:()=>[784,988,1175].forEach((f,i)=>T(f,i*.09,.2)),
  win:()=>[523,659,784,1047,1319,1568].forEach((f,i)=>T(f,i*.11,.4)),
@@ -1036,12 +1060,12 @@ EA.house=tab=>{const P=EA.P;EA.hTab=tab||EA.hTab||'wall';if(!EA.hItem(P.house.wa
  const T=EA.HC.find(t=>t.k===EA.hTab)||EA.HC[0],isCss=T.k==='wall'||T.k==='floor',cur=EA.hList(T.k);
  const tabs=EA.HC.map(t=>`<button class="htab${t.k===T.k?' on':''}" onclick="EA.house('${t.k}')"><span>${t.i}</span><small>${t.n}${t.m?' '+EA.hList(t.k).length+'/'+t.m:''}</small></button>`).join('');
  const items=T.items.map(it=>{const own=!!P.hown[it[0]],use=isCss?P.house[T.k]===it[0]:cur.includes(it[0]),vis=isCss?`<span class="hsw" style="background:${it[3]}"></span>`:`<span class="hem">${it[3]}</span>`;
-  return`<button class="hit${use?' use':''}${!own&&P.coins<it[2]?' poor':''}" onclick="EA.hClick('${it[0]}')">${vis}<b>${it[1]}</b><small>${use?'✔ In room':own?'Tap to place':'🪙 '+it[2]}</small></button>`}).join('');
- EA.page('house',`<div class="hbar"><button class="back" onclick="EA.chars()">‹ Back</button><span class="title">🏠 My House</span></div>${EA.houseScene()}<div class="htabs">${tabs}</div><div class="hgrid">${items}</div><button class="hsur" onclick="EA.hSurprise()">🎁 Surprise me!<small>🪙 45 · a new random item</small></button><div style="height:110px"></div>`,{nav:true})};
+  return`<button class="hit${use?' use':''}${!own&&P.coins<EA.hPrice(it[0])?' poor':''}" onclick="EA.hClick('${it[0]}')">${!own?`<span class="hgoal${P.goal===it[0]?' on':''}" onclick="event.stopPropagation();EA.setGoal('${it[0]}')">🐷</span>`:''}${!own&&EA.deals().includes(it[0])?'<em class="hdl">-40%</em>':''}${vis}<b>${it[1]}</b><small>${use?'✔ In room':own?'Tap to place':(EA.deals().includes(it[0])?'<s>🪙 '+it[2]+'</s> 🪙 '+EA.hPrice(it[0]):'🪙 '+it[2])}</small></button>`}).join('');
+ EA.page('house',`<div class="hbar"><button class="back" onclick="EA.chars()">‹ Back</button><span class="title">🏠 My House</span></div>${EA.houseScene()}${EA.goalBar()}${EA.dealsStrip()}<div class="htabs">${tabs}</div><div class="hgrid">${items}</div><button class="hsur" onclick="EA.hSurprise()">🎁 Surprise me!<small>🪙 45 · a new random item</small></button><div style="height:110px"></div>`,{nav:true})};
 EA.hPlace=(k,id)=>{const P=EA.P,T=EA.HC.find(t=>t.k===k);if(!T.m){P.house[k]=id;return}let l=EA.hList(k).slice();const i=l.indexOf(id);if(i>=0)l.splice(i,1);else{l.push(id);while(l.length>T.m)l.shift()}P.house[k]=l};
-EA.hClick=id=>{const P=EA.P,x=EA.hItem(id);if(!x)return;const k=x.t.k,price=x.i[2];
+EA.hClick=id=>{const P=EA.P,x=EA.hItem(id);if(!x)return;const k=x.t.k,price=EA.hPrice(id);
  if(!P.hown[id]){if(P.coins<price){EA.sfx('tap');EA.toast(`🪙 ${price-P.coins} more coins to get this, ${esc(P.name)}!<br><small>Keep playing to collect coins.</small>`,2600);return}
-  P.coins-=price;P.hown[id]=1;EA.hPlace(k,id);EA.save();EA.top();EA.sfx('unlock');EA.fx&&EA.fx.confetti(40);EA.house(k);return}
+  P.coins-=price;P.hown[id]=1;EA.hPlace(k,id);const gl=P.goal===id;if(gl)P.goal='';EA.save();EA.top();EA.sfx('unlock');EA.fx&&EA.fx.confetti(gl?90:40);if(gl){EA.fx&&EA.fx.fireworks(3);setTimeout(()=>EA.say('You saved up and got it, '+P.name+'!'),400)}EA.house(k);return}
  EA.hPlace(k,id);EA.save();EA.sfx('tap');EA.house(k)};
 EA.hSurprise=()=>{const P=EA.P,pool=[];EA.HC.forEach(t=>t.items.forEach(i=>{if(!P.hown[i[0]]&&i[2]>0)pool.push([t,i])}));
  if(!pool.length){EA.toast(`🌟 You have everything, ${esc(P.name)}!`,2400);return}
@@ -1050,7 +1074,112 @@ EA.hSurprise=()=>{const P=EA.P,pool=[];EA.HC.forEach(t=>t.items.forEach(i=>{if(!
  const vis=(t.k==='wall'||t.k==='floor')?`<span class="hsw big" style="background:${i[3]}"></span>`:`<span class="gbig">${i[3]}</span>`;
  EA.modal(`<div class="rays sm"></div>${vis}<h2>Surprise, ${esc(P.name)}!</h2><p class="gday">You got: ${esc(i[1])}!</p><button class="btn big green" onclick="EA.closeModal();EA.house('${t.k}')">Put it in my room! 🏠</button>`,null,'')};
 {const _c=EA.chars;EA.chars=function(){_c.apply(this,arguments);try{const h=document.querySelector('#main .h2');if(h)h.insertAdjacentHTML('beforebegin',`<button class="housebtn" onclick="EA.sfx('tap');EA.house()"><span>🏠</span><b>Visit my house<small>Decorate it with your coins!</small></b></button>`)}catch(e){}}}
-{const _m=EA.map;EA.map=function(){_m.apply(this,arguments);try{const d=document.querySelector('#main .dmc');if(d)d.insertAdjacentHTML('afterend',`<button class="housebtn sm" onclick="EA.sfx('tap');EA.house()"><span>🏠</span><b>My House<small>Decorate with your coins</small></b></button>`)}catch(e){}}}
+{const _m=EA.map;EA.map=function(){_m.apply(this,arguments);try{const d=document.querySelector('#main .dmc');if(d)d.insertAdjacentHTML('afterend',`<button class="housebtn sm" onclick="EA.sfx('tap');EA.house()"><span>🏠</span><b>My House<small>${EA.goalText()}</small></b></button><button class="housebtn sm wheelb" onclick="EA.wheel()"><span>🎡</span><b>Lucky Wheel<small>${EA.wheelUsed()?'Come back tomorrow!':'Spin it! One free spin a day'}</small></b></button>`);EA.cloudStart()}catch(e){}}}
+
+/* =====  BATCH 1: lucky wheel, saving goal, treasure clouds, daily deals  ===== */
+EA.deals=()=>{const t=EA.today();let h=0;for(const c of t)h=(h*31+c.charCodeAt(0))>>>0;const pool=[];EA.HC.forEach(T=>{if(T.k==='wall'||T.k==='floor')return;T.items.forEach(i=>{if(i[2]>=25)pool.push(i[0])})});
+ const out=[];let x=h;while(out.length<2&&pool.length){x=(x*1103515245+12345)>>>0;const id=pool[x%pool.length];if(!out.includes(id))out.push(id)}return out};
+EA.hPrice=id=>{const x=EA.hItem(id);if(!x)return 0;const p=x.i[2];return EA.deals().includes(id)?Math.max(5,Math.round(p*.6/5)*5):p};
+EA.hVis=(t,i,sz)=>(t.k==='wall'||t.k==='floor')?`<span class="hsw" style="background:${i[3]};width:${sz||40}px;height:${Math.round((sz||40)*.8)}px"></span>`:`<span class="hem" style="font-size:${sz||40}px">${i[3]}</span>`;
+EA.dealsStrip=()=>{const P=EA.P,ids=EA.deals().filter(id=>!P.hown[id]);if(!ids.length)return'';
+ return`<div class="deals"><b>🛍️ Today's deals <small>-40%</small></b><div class="dlr">${ids.map(id=>{const x=EA.hItem(id);return`<button class="dl" onclick="EA.hClick('${id}')">${EA.hVis(x.t,x.i,38)}<small>${esc(x.i[1])}</small><span><s>🪙${x.i[2]}</s> 🪙${EA.hPrice(id)}</span></button>`}).join('')}</div></div>`};
+EA.goalBar=()=>{const P=EA.P;if(P.goal&&P.hown[P.goal])P.goal='';const x=P.goal&&EA.hItem(P.goal);
+ if(!x)return`<div class="goalb none">🐷 Tap the pig on an item to save up for it!</div>`;const pr=EA.hPrice(P.goal),pc=Math.min(100,Math.round(P.coins/pr*100));
+ return`<div class="goalb"><span class="gi">${EA.hVis(x.t,x.i,34)}</span><div class="gt"><b>🐷 Saving for ${esc(x.i[1])}</b><span class="dmb"><i style="width:${pc}%"></i></span></div>${P.coins>=pr?`<button class="btn green gbuy" onclick="EA.hClick('${P.goal}')">Get it!</button>`:`<span class="gn">${P.coins}/${pr}</span>`}</div>`};
+EA.goalText=()=>{const P=EA.P,x=P.goal&&EA.hItem(P.goal);return x&&!P.hown[P.goal]?`🐷 Saving: ${Math.min(P.coins,EA.hPrice(P.goal))}/${EA.hPrice(P.goal)} for ${esc(x.i[1])}`:'Decorate with your coins'};
+EA.setGoal=id=>{const P=EA.P,x=EA.hItem(id);if(!x||P.hown[id])return;if(P.goal===id){P.goal='';EA.save();EA.sfx('tap');EA.house(EA.hTab);return}
+ P.goal=id;EA.save();EA.sfx('star');const pr=EA.hPrice(id);EA.house(EA.hTab);EA.toast(P.coins>=pr?`🐷 You can get the ${esc(x.i[1])} now, ${esc(P.name)}!`:`🐷 Saving for the ${esc(x.i[1])}!<br><small>${pr-P.coins} more coins to go</small>`,2600)};
+/* lucky wheel */
+EA.WH=[['🪙 5','c',5,22,'#ff6b8b'],['🪙 10','c',10,22,'#ffb020'],['⭐ 1','s',1,14,'#34c98b'],['🪙 15','c',15,14,'#4da3ff'],['🎁','b',1,8,'#a974ff'],['🪙 25','c',25,10,'#ff8a3d'],['🏠','i',1,6,'#14b8a6'],['🪙 50','c',50,4,'#f43f5e']];
+EA.wheelUsed=()=>EA.P.wheel.last===EA.today();
+EA.wheelSVG=()=>{const R=110,n=8,a=2*Math.PI/n;let s='';EA.WH.forEach((w,i)=>{const x1=R+R*Math.sin(i*a),y1=R-R*Math.cos(i*a),x2=R+R*Math.sin((i+1)*a),y2=R-R*Math.cos((i+1)*a),m=(i+.5)*a,tx=R+R*.66*Math.sin(m),ty=R-R*.66*Math.cos(m);
+  s+=`<path d="M${R} ${R}L${x1.toFixed(1)} ${y1.toFixed(1)}A${R} ${R} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)}Z" fill="${w[4]}" stroke="#fff" stroke-width="3"/><text x="${tx.toFixed(1)}" y="${ty.toFixed(1)}" text-anchor="middle" dominant-baseline="middle" font-size="${w[0].length>3?15:26}" font-weight="900" fill="#fff" stroke="rgba(0,0,0,.35)" stroke-width=".7" paint-order="stroke" transform="rotate(${((i+.5)*45).toFixed(1)} ${tx.toFixed(1)} ${ty.toFixed(1)})">${w[0]}</text>`});
+ return`<svg viewBox="-6 -6 232 232" width="270" height="270"><g id="wgrp" style="transform-origin:110px 110px;transition:transform 4.2s cubic-bezier(.12,.7,.1,1)">${s}</g><circle cx="110" cy="110" r="16" fill="#fff" stroke="#f59e0b" stroke-width="5"/></svg>`};
+EA.wheel=()=>{const P=EA.P;if(EA.wheelUsed()){EA.sfx('tap');EA.toast(`🎡 You already spun today, ${esc(P.name)}!<br><small>Come back tomorrow for another spin.</small>`,2800);return}
+ EA.modal(`<h2>🎡 Lucky Wheel</h2><div class="wheelw"><div class="wptr">▼</div>${EA.wheelSVG()}</div><p id="wres" class="gday">Everybody wins! Tap SPIN!</p><button id="wbtn" class="btn big green" onclick="EA.spin()">SPIN! 🎡</button><button class="btn" id="wcl" onclick="EA.closeModal()">Close</button>`,null,'')};
+EA.spin=()=>{const P=EA.P;if(EA.wheelUsed())return;const tot=EA.WH.reduce((a,w)=>a+w[3],0);let r=Math.random()*tot,i=0;for(;i<EA.WH.length;i++){r-=EA.WH[i][3];if(r<=0)break}if(i>=EA.WH.length)i=0;
+ P.wheel.last=EA.today();EA.save();const b=el('wbtn');if(b){b.disabled=true;b.style.opacity=.5}const g=el('wgrp');const ang=360*6+(360-(i*45+22.5))+(Math.random()*24-12);if(g)g.style.transform=`rotate(${ang}deg)`;EA.sfx('tap');
+ const tk=setInterval(()=>EA.sfx('tick'),230);setTimeout(()=>{clearInterval(tk);const w=EA.WH[i];let msg='';
+  if(w[1]==='c'){P.coins+=w[2];msg=`${w[2]} coins 🪙`}else if(w[1]==='s'){P.stars+=w[2];msg=`${w[2]} star ⭐`}else if(w[1]==='b'){P.boxes++;msg='a mystery box 🎁'}
+  else{const pool=[];EA.HC.forEach(t=>t.items.forEach(x=>{if(!P.hown[x[0]]&&x[2]>0)pool.push([t,x])}));if(pool.length){const [t,x]=pool[Math.floor(Math.random()*pool.length)];P.hown[x[0]]=1;EA.hPlace(t.k,x[0]);msg=`a new ${x[1]} for your room! ${x[3].length<4?x[3]:''}`}else{P.coins+=25;msg='25 coins 🪙'}}
+  EA.save();EA.top();EA.sfx('win');EA.fx&&EA.fx.confetti(90);const rs=el('wres');if(rs)rs.innerHTML=`🎉 You won ${msg}<br>${esc(P.name)}!`;const bb=el('wbtn');if(bb)bb.style.display='none';const cl=el('wcl');if(cl){cl.className='btn big green';cl.textContent='Yay! 🎉'}
+  EA.say('You won '+msg.replace(/[^\w\s!]/g,'')+', '+P.name+'!');EA.nav&&EA.nav(true)},4400)};
+/* treasure clouds on the map: tap for coins (max 5 a day) */
+EA.cloudStart=()=>{if(!EA._cl)EA._cl=setInterval(()=>{try{const P=EA.P;if(!P||document.body.dataset.scr!=='map'||document.querySelector('.tcloud')||document.getElementById('ovl').classList.contains('on'))return;
+  const t=EA.today();if(P.clouds.d!==t)P.clouds={d:t,n:0};if(P.clouds.n>=5)return;if(Math.random()<.55)EA.cloud()}catch(e){}},8000);clearTimeout(EA._c5);EA._c5=setTimeout(()=>{try{if(document.body.dataset.scr==='map'&&EA.P&&EA.P.clouds.n<5&&EA.P.clouds.d!==undefined){const t=EA.today();if(EA.P.clouds.d!==t)EA.P.clouds={d:t,n:0};if(EA.P.clouds.n<5&&!document.querySelector('.tcloud'))EA.cloud()}}catch(e){}},5000)};
+EA.cloud=()=>{const b=document.createElement('button');b.className='tcloud';b.innerHTML='☁️<i>🪙</i>';b.style.top=(120+Math.random()*220)+'px';b.onclick=()=>{const P=EA.P,v=5+Math.floor(Math.random()*6);P.coins+=v;P.clouds.n++;EA.save();EA.top();EA.sfx('star');const r=b.getBoundingClientRect();EA.fx&&EA.fx.burst(r.x+r.width/2,r.y+r.height/2,30);b.remove();EA.toast(`🪙 +${v} coins, ${esc(P.name)}!`,1600)};b.addEventListener('animationend',()=>b.remove());document.body.appendChild(b)};
+{const _p=EA.page;EA.page=function(){document.querySelectorAll('.tcloud').forEach(x=>x.remove());return _p.apply(this,arguments)}}
+
+/* ===== BATCH 2: rooms, drag placement, visit, photo, set trophies, pet feeding (all additive) ===== */
+EA.ROOMS=[{id:'home',n:'My Room',i:'🏠',cost:0},
+ {id:'garden',n:'Garden',i:'🌳',cost:100,w:'linear-gradient(#aee6ff,#e6f8ff)',f:'repeating-linear-gradient(90deg,#7ddc6a 0 30px,#6bcb58 30px 60px)'},
+ {id:'beach',n:'Beach',i:'🏖️',cost:150,w:'linear-gradient(#9be3ff 0 55%,#3fb8e8 55%)',f:'repeating-linear-gradient(90deg,#f6dfa4 0 36px,#f0d28c 36px 38px)'},
+ {id:'space',n:'Space',i:'🪐',cost:200,w:'radial-gradient(circle at 20% 30%,#fff 0 1.5px,transparent 2.5px),radial-gradient(circle at 72% 20%,#fff 0 1.5px,transparent 2.5px),radial-gradient(circle at 50% 62%,#fff 0 1.5px,transparent 2.5px),radial-gradient(circle at 88% 52%,#fff 0 1.5px,transparent 2.5px),linear-gradient(#1b1464,#4b2a9a)',f:'repeating-linear-gradient(90deg,#b9b4d6 0 34px,#a8a2c9 34px 36px)'}];
+{const _n=EA.norm;EA.norm=function(p){const d=_n.apply(this,arguments),s=p&&typeof p==='object'?p:{};
+ const ids={};EA.HC.forEach(t=>t.items.forEach(i=>ids[i[0]]=t.k));const rd={};EA.ROOMS.forEach(r=>{if(r.id!=='home')rd[r.id]=1});
+ d.rooms={};const R=s.rooms&&typeof s.rooms==='object'?s.rooms:{};
+ Object.keys(rd).forEach(rid=>{const r=R[rid];if(!r||typeof r!=='object')return;const o={};EA.HC.forEach(t=>{if(!t.m)return;const v=r[t.k];o[t.k]=(Array.isArray(v)?v:[]).filter((x,i,q)=>ids[x]===t.k&&d.hown&&d.hown[x]&&q.indexOf(x)===i).slice(-t.m)});d.rooms[rid]=o});
+ d.hpos={};const H=s.hpos&&typeof s.hpos==='object'?s.hpos:{};
+ Object.keys(H).slice(0,300).forEach(k=>{const m=k.split(':'),v=H[k];if(m.length===2&&(m[0]==='home'||rd[m[0]])&&ids[m[1]]&&Array.isArray(v)&&isFinite(v[0])&&isFinite(v[1]))d.hpos[k]=[Math.max(4,Math.min(96,+v[0])),Math.max(8,Math.min(92,+v[1]))]});
+ d.sets={};const S=s.sets&&typeof s.sets==='object'?s.sets:{};EA.HC.forEach(t=>{if(S[t.k])d.sets[t.k]=1});
+ d.pets={};const Pt=s.pets&&typeof s.pets==='object'?s.pets:{};Object.keys(Pt).forEach(k=>{if(ids[k]==='pet'){const n=Math.floor(+Pt[k]);if(n>0)d.pets[k]=Math.min(n,99999)}});
+ d.room=(s.room==='home'||(rd[s.room]&&d.rooms[s.room]))?s.room:'home';return d}}
+{const _d=EA.def;EA.def=function(){const d=_d.apply(this,arguments);d.rooms={};d.hpos={};d.sets={};d.pets={};d.room='home';return d}}
+EA.hH=(Q,rid)=>rid==='home'?Q.house:(Q.rooms[rid]||{});
+EA.hList=k=>{const P=EA.P,v=EA.hH(P,P.room)[k];return Array.isArray(v)?v:(v?[v]:[])};
+EA.hPlace=(k,id)=>{const P=EA.P,T=EA.HC.find(t=>t.k===k);if(!T.m){P.house[k]=id;return}
+ const H=P.room==='home'?P.house:(P.rooms[P.room]||(P.rooms[P.room]={}));let l=(Array.isArray(H[k])?H[k]:(H[k]?[H[k]]:[])).slice();const i=l.indexOf(id);if(i>=0)l.splice(i,1);else{l.push(id);while(l.length>T.m)l.shift()}H[k]=l};
+EA.houseScene=(Q,rid,o)=>{Q=Q||EA.P;rid=rid||Q.room||'home';o=o||{};const R=EA.ROOMS.find(r=>r.id===rid)||EA.ROOMS[0],H=EA.hH(Q,R.id);
+ const w=R.id==='home'?EA.hItem(H.wall).i[3]:R.w,f=R.id==='home'?EA.hItem(H.floor).i[3]:R.f;let it='';
+ EA.HC.forEach(t=>{if(!t.m)return;const l=Array.isArray(H[t.k])?H[t.k]:(H[t.k]?[H[t.k]]:[]);l.forEach((id,j)=>{const e=EA.hItem(id),sl=EA.HPOS[t.k][j];if(!e||!sl)return;const ov=Q.hpos&&Q.hpos[R.id+':'+id];let st;
+  if(ov)st=`left:${ov[0]}%;top:${ov[1]}%;z-index:${Math.round(ov[1])};transform:translate(-50%,-50%);font-size:${sl[3]}px`;
+  else st=`left:${sl[1]}%;${sl[0]==='b'?`bottom:${sl[2]}%;z-index:${100-sl[2]}`:`top:${sl[2]}%;z-index:5`};font-size:${sl[3]}px`;
+  const hr=t.k==='pet'&&Q.pets&&Q.pets[id]?`<i class="hh">❤️${Q.pets[id]}</i>`:'';
+  const cls='hi'+(t.k==='pet'?' pt':'')+(o.edit?' mv':'')+(t.k==='pet'&&!o.edit&&!o.visit?' pf':'');
+  it+=`<span class="${cls}" data-id="${id}" style="${st}"${cls.includes('pf')?` onclick="EA.feed('${id}',this)"`:''}>${e.i[3]}${hr}</span>`})});
+ const ch=o.visit?`<div class="hchar" style="pointer-events:none">${charSVG(Q.fav,{size:132,acc:Q.wear[Q.fav],mood:'happy'})}</div>`:`<button class="hchar" ${o.edit?'style="pointer-events:none" ':''}onclick="EA.houseTap()" aria-label="Say hi">${charSVG(Q.fav,{size:132,acc:Q.wear[Q.fav],mood:'happy'})}</button>`;
+ return`<div class="hscene" id="hscn"><div class="hwall" style="background:${w}"></div><div class="hfloor" style="background:${f}"></div>${it}${ch}</div>`};
+EA.roomChips=(Q,onclk,showLocked)=>EA.ROOMS.map(r=>{const un=r.id==='home'||!!Q.rooms[r.id];if(!un&&!showLocked)return'';const on=(Q.room||'home')===r.id;
+ return`<button class="rchip${on?' on':''}${un?'':' lock'}" onclick="${un?onclk(r.id):`EA.buyRoom('${r.id}')`}"><span>${un?r.i:'🔒'}</span><small>${r.n}${un?'':' 🪙'+r.cost}</small></button>`}).join('');
+EA.room=rid=>{const P=EA.P;if(rid!=='home'&&!P.rooms[rid])return;P.room=rid;if(rid!=='home'&&(EA.hTab==='wall'||EA.hTab==='floor'))EA.hTab='big';EA.editing=false;EA.save();EA.sfx('tap');EA.house()};
+EA.buyRoom=rid=>{const P=EA.P,R=EA.ROOMS.find(r=>r.id===rid);if(!R||P.rooms[rid])return;
+ if(P.coins<R.cost){EA.sfx('tap');EA.toast(`🪙 ${R.cost-P.coins} more coins to open the ${R.n}, ${esc(P.name)}!<br><small>Keep playing to collect coins.</small>`,2600);return}
+ EA.modal(`<div class="gbig">${R.i}</div><h2>Open the ${R.n}?</h2><p class="gday">🪙 ${R.cost}</p><button class="btn big green" onclick="EA.doBuyRoom('${rid}')">Yes! ✨</button><button class="btn" onclick="EA.closeModal()">Not now</button>`,null,'')};
+EA.doBuyRoom=rid=>{const P=EA.P,R=EA.ROOMS.find(r=>r.id===rid);if(!R||P.rooms[rid]||P.coins<R.cost)return;P.coins-=R.cost;P.rooms[rid]={};P.room=rid;EA.hTab='big';EA.save();EA.top();EA.closeModal();EA.sfx('unlock');EA.fx&&EA.fx.confetti(80);setTimeout(()=>EA.say('A new room, '+P.name+'!'),300);EA.house()};
+EA.edit=()=>{EA.editing=!EA.editing;EA.sfx('tap');EA.house()};
+EA.hreset=()=>{const P=EA.P,pre=P.room+':';Object.keys(P.hpos).forEach(k=>{if(k.indexOf(pre)===0)delete P.hpos[k]});EA.save();EA.sfx('tap');EA.house()};
+EA.dragInit=()=>{const sc=document.getElementById('hscn');if(!sc)return;sc.querySelectorAll('.hi.mv').forEach(e=>{e.onpointerdown=ev=>{ev.preventDefault();const P=EA.P,key=P.room+':'+e.dataset.id,r=sc.getBoundingClientRect();try{e.setPointerCapture(ev.pointerId)}catch(_){}
+  const mv=q=>{const x=Math.max(4,Math.min(96,(q.clientX-r.left)/r.width*100)),y=Math.max(8,Math.min(92,(q.clientY-r.top)/r.height*100));e.style.left=x+'%';e.style.top=y+'%';e.style.bottom='auto';e.style.transform='translate(-50%,-50%)';e.style.zIndex=Math.round(y);P.hpos[key]=[x,y]};
+  e.classList.add('drag');e.onpointermove=mv;e.onpointerup=e.onpointercancel=()=>{e.onpointermove=null;e.onpointerup=null;e.classList.remove('drag');EA.save();EA.sfx('tap')};mv(ev)}})};
+EA.feed=(id,el)=>{const P=EA.P,x=EA.hItem(id);if(!x||EA.editing)return;
+ if(P.coins<5){EA.sfx('tap');el.classList.remove('wig');void el.offsetWidth;el.classList.add('wig');EA.toast(`🍖 ${esc(x.i[1])} would love a snack, ${esc(P.name)}!<br><small>🪙 5 coins</small>`,2200);return}
+ P.coins-=5;P.pets[id]=(P.pets[id]||0)+1;EA.save();EA.top();EA.sfx('star');
+ const r=el.getBoundingClientRect();for(let i=0;i<3;i++){const h=document.createElement('span');h.className='hfly';h.textContent=i===1?'🍖':'❤️';h.style.left=(r.left+r.width/2+(i-1)*18)+'px';h.style.top=r.top+'px';h.style.animationDelay=(i*.12)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),1300)}
+ const hh=el.querySelector('.hh');if(hh)hh.textContent='❤️'+P.pets[id];else{const n=document.createElement('i');n.className='hh';n.textContent='❤️'+P.pets[id];el.appendChild(n)}
+ el.classList.remove('wig');void el.offsetWidth;el.classList.add('wig');if(P.pets[id]%3===1)setTimeout(()=>EA.say('Yum! Thank you '+P.name+'!'),500)};
+EA.setCheck=()=>{const P=EA.P,got=[];if(document.getElementById('ovl').classList.contains('on'))return;
+ EA.HC.forEach(t=>{if(P.sets[t.k])return;if(t.items.every(i=>P.hown[i[0]]))got.push(t)});if(!got.length)return;
+ got.forEach(t=>P.sets[t.k]=1);const b=got.length*100;P.coins+=b;EA.save();EA.top();EA.sfx('unlock');EA.fx&&(EA.fx.confetti(120),EA.fx.fireworks&&EA.fx.fireworks(3));
+ EA.modal(`<div class="rays sm"></div><div class="gbig">🏆</div><h2>Full set, ${esc(EA.P.name)}!</h2><p class="gday">You have every ${got.map(t=>esc(t.n)).join(' + ')}!<br>🎁 Bonus: 🪙 ${b}</p><button class="btn big green" onclick="EA.closeModal();EA.house()">Yay! 🎉</button>`,null,'');setTimeout(()=>EA.say('You got the whole set, '+P.name+'!'),500)};
+EA.photo=()=>{const P=EA.P;EA.sfx('star');EA.fx&&EA.fx.burst(innerWidth/2,innerHeight*.3,30);
+ EA.modal(`<div class="pframe"><div class="pcap">📸 ${esc(P.name)}'s room</div>${EA.houseScene(P,P.room,{visit:1})}<small>Take a screenshot to keep this photo! 📱</small></div><button class="btn big green" onclick="EA.closeModal()">Done ✔</button>`,null,'photo')};
+EA.visitList=()=>{const P=EA.P,l=EA.players().filter(x=>x.id!==P.id).map(x=>EA.load(x.id)).filter(Boolean);
+ if(!l.length){EA.toast('No friends to visit yet 🏠',1800);return}
+ EA.page('visit',`<div class="hbar"><button class="back" onclick="EA.house()">‹ Back</button><span class="title">👀 Visit a room</span></div><div class="vgrid">${l.map(d=>`<button class="pchip" onclick="EA.visit('${d.id}')"><span>${charSVG(d.fav,{size:56,acc:d.wear[d.fav]})}</span><b>${esc(d.name)}</b><small>🏠 ${Object.keys(d.rooms).length+1} rooms</small></button>`).join('')}</div>`,{nav:true})};
+EA.visit=(id,rid)=>{const Q=EA.load(id);if(!Q)return;rid=(rid==='home'||Q.rooms[rid])?rid:'home';Q.room=rid;EA._vq=Q;EA.sfx('tap');
+ EA.page('visit',`<div class="hbar"><button class="back" onclick="EA.visitList()">‹ Back</button><span class="title">🏠 ${esc(Q.name)}'s room</span></div><div class="rrow">${EA.roomChips(Q,r=>`EA.visit('${id}','${r}')`,false)}</div>${EA.houseScene(Q,rid,{visit:1})}<button class="hsur" onclick="EA.sfx('star');EA.say('Hi ${esc(Q.name).replace(/'/g,'')}! Nice room!')">👋 Say hi!<small>Your room is lovely too</small></button><div style="height:110px"></div>`,{nav:true})};
+EA.house=tab=>{const P=EA.P;EA.hTab=tab||EA.hTab||'wall';if(!EA.hItem(P.house.wall)||!EA.hItem(P.house.floor)){P.house.wall='w0';P.house.floor='f0'}
+ if(!P.rooms[P.room]&&P.room!=='home')P.room='home';
+ const away=P.room!=='home';if(away&&(EA.hTab==='wall'||EA.hTab==='floor'))EA.hTab='big';
+ const T=EA.HC.find(t=>t.k===EA.hTab)||EA.HC[0],isCss=T.k==='wall'||T.k==='floor',cur=EA.hList(T.k);
+ const tabs=EA.HC.filter(t=>!(away&&(t.k==='wall'||t.k==='floor'))).map(t=>`<button class="htab${t.k===T.k?' on':''}" onclick="EA.house('${t.k}')"><span>${t.i}</span><small>${t.n}${t.m?' '+EA.hList(t.k).length+'/'+t.m:''}${P.sets[t.k]?' 🏆':''}</small></button>`).join('');
+ const items=T.items.map(it=>{const own=!!P.hown[it[0]],use=isCss?P.house[T.k]===it[0]:cur.includes(it[0]),vis=isCss?`<span class="hsw" style="background:${it[3]}"></span>`:`<span class="hem">${it[3]}</span>`;
+  return`<button class="hit${use?' use':''}${!own&&P.coins<EA.hPrice(it[0])?' poor':''}" onclick="EA.hClick('${it[0]}')">${!own?`<span class="hgoal${P.goal===it[0]?' on':''}" onclick="event.stopPropagation();EA.setGoal('${it[0]}')">🐷</span>`:''}${!own&&EA.deals().includes(it[0])?'<em class="hdl">-40%</em>':''}${vis}<b>${it[1]}</b><small>${use?'✔ In room':own?'Tap to place':(EA.deals().includes(it[0])?'<s>🪙 '+it[2]+'</s> 🪙 '+EA.hPrice(it[0]):'🪙 '+it[2])}</small></button>`}).join('');
+ const others=EA.players().some(x=>x.id!==P.id);
+ EA.page('house',`<div class="hbar"><button class="back" onclick="EA.editing=false;EA.chars()">‹ Back</button><span class="title">🏠 My House</span></div><div class="rrow">${EA.roomChips(P,r=>`EA.room('${r}')`,true)}</div>${EA.houseScene(P,P.room,{edit:EA.editing})}
+ ${EA.editing?`<div class="hint">✋ Drag things to move them!</div>`:''}<div class="hact"><button class="${EA.editing?'on':''}" onclick="EA.edit()">${EA.editing?'✔ Done':'✋ Move things'}</button>${EA.editing?'<button onclick="EA.hreset()">↩ Reset</button>':'<button onclick="EA.photo()">📸 Photo</button>'}${others&&!EA.editing?'<button onclick="EA.visitList()">👀 Visit</button>':''}</div>
+ ${EA.goalBar()}${EA.dealsStrip()}<div class="htabs">${tabs}</div><div class="hgrid">${items}</div><button class="hsur" onclick="EA.hSurprise()">🎁 Surprise me!<small>🪙 45 · a new random item</small></button><div style="height:110px"></div>`,{nav:true});
+ if(EA.editing)EA.dragInit();setTimeout(()=>{try{if(EA.scr==='house')EA.setCheck()}catch(e){}},500)};
 
 
 EA.boot();
